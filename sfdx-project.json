@@ -1,0 +1,57 @@
+{
+  "$schema": "https://raw.githubusercontent.com/flxbl-io/json-schemas/main/sfdx-project.schema.json",
+  "packageDirectories": [
+    {
+      "path": "common",
+      "package": "common",
+      "versionNumber": "1.0.0.NEXT"
+    },
+    {
+      "path": "core",
+      "package": "core",
+      "versionNumber": "1.0.0.NEXT",
+      "dependencies": [
+        {
+          "package": "common",
+          "versionNumber": "1.0.0.NEXT"
+        },
+        {
+          "package": "NebullaLogger@4.16.5"
+        }
+      ]
+    },
+    {
+      "path": "featureA",
+      "package": "featureA",
+      "versionNumber": "1.0.0.NEXT",
+      "dependencies": [
+        {
+          "package": "core",
+          "versionNumber": "1.0.0.NEXT"
+        }
+      ]
+    },
+    {
+      "path": "featureB",
+      "package": "featureB",
+      "versionNumber": "1.0.0.NEXT",
+      "dependencies": [
+        {
+          "package": "core",
+          "versionNumber": "1.0.0.NEXT"
+        }
+      ]
+    },
+    {
+      "path": "src-temp",
+      "default": true
+    }
+  ],
+  "name": "package-lab",
+  "namespace": "",
+  "sfdcLoginUrl": "https://login.salesforce.com",
+  "sourceApiVersion": "62.0",
+  "packageAliases": {
+    "NebullaLogger@4.16.5": "04tKe0000011N4KIAU"
+  }
+}
